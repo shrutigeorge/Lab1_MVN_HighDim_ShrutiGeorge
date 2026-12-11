@@ -20,6 +20,12 @@ produce more stable covariance estimates:
 The analysis is performed in R using simulated ETF returns.
 
 ## The Scenario
+You are hired as a Quantitative Data Architect for a boutique investment firm. The firm manages
+a portfolio of p = 50 sector-specific ETFs. You are given n = 40 months of historical returns.
+The portfolio manager wants to use Markowitz Mean-Variance Optimization to allocate funds, which
+requires calculating the inverse of the covariance matrix (Σ).
+However, because p > n, the classical Maximum Likelihood Estimator (MLE) of the covariance matrix
+is singular. The traditional optimization model has crashed.
 
   Item                                                Value
   ------------------------- -------------------------------
